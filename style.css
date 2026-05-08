@@ -1,0 +1,164 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #f6f1e9;
+  color: #333;
+}
+
+/* HEADER */
+.header {
+  position: sticky;
+  top: 0;
+  background: #3d4b2f;
+  padding: 15px 0;
+  z-index: 1000;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  width: 85%;
+  margin: auto;
+  align-items: center;
+}
+
+.logo {
+  color: #f4d58d;
+  font-family: 'Playfair Display', serif;
+  font-size: 20px;
+}
+
+.menu {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  color: white;
+}
+
+/* HERO */
+.hero {
+  height: 90vh;
+  background: url('https://images.unsplash.com/photo-1500382017468-9049fed747ef') center/cover no-repeat;
+  display: flex;
+  align-items: center;
+}
+
+.hero-content {
+  margin-left: 10%;
+  color: white;
+}
+
+.hero h1 {
+  font-size: 60px;
+  font-family: 'Playfair Display', serif;
+}
+
+.hero button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background: #f4d58d;
+  border: none;
+  cursor: pointer;
+}
+
+/* ABOUT */
+.about {
+  padding: 60px 10%;
+  background: #fff;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 30px;
+}
+
+.about h2 {
+  font-family: 'Playfair Display', serif;
+  margin-bottom: 15px;
+}
+
+/* PROSES */
+.proses {
+  padding: 60px 10%;
+  background: #8b5e3c;
+  color: white;
+}
+
+.proses h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  font-family: 'Playfair Display', serif;
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  color: black;
+  padding: 15px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* GALERI */
+.galeri {
+  padding: 60px 10%;
+  text-align: center;
+}
+
+.galeri-grid {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.galeri img {
+  border-radius: 10px;
+}
+
+/* ACARA */
+.acara {
+  padding: 60px 10%;
+  background: #eee;
+  text-align: center;
+}
+
+.acara-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.event {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.event h3 {
+  font-size: 30px;
+  color: #8b5e3c;
+}
+
+/* FOOTER */
+.footer {
+  background: #3d4b2f;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
